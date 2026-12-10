@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/nit-warangal-resume-template?ref=github)
 
-![NIT Warangal Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25756-285f-72bb-b8a7-2a87e16b292b/1796765969747.webp)
+![NIT Warangal Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25756-285f-72bb-b8a7-2a87e16b292b/1796765969747.webp)
 
 [Download the sample PDF](nit-warangal-resume-template.pdf)
 
